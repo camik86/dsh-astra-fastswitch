@@ -1,0 +1,58 @@
+{
+  "name": "@local/dsh-fastswitch",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "切换会话时把首屏历史请求的 minMessages 下限从 50 降到 20，减少首屏渲染量。",
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "test/client.test.js"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "~3.20.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/camik86/dsh-fastswitch.git"
+  },
+  "homepage": "https://github.com/camik86/dsh-fastswitch#readme",
+  "bugs": {
+    "url": "https://github.com/camik86/dsh-fastswitch/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "performance",
+    "session",
+    "history",
+    "switch"
+  ]
+}
