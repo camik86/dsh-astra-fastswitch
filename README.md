@@ -1,8 +1,10 @@
-# 快速切换 · dsh-fastswitch
+# 快速切换 · dsh-astra-fastswitch
 
 在 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 切换会话时，把首屏历史消息请求的 `minMessages` 下限从 50 降到 20，以减少首屏需要处理的历史量。**默认开启**。
 
 > 社区插件，不是 DeepSeek 官方产品。
+>
+> 从 v0.2.0 起本项目改名为 `dsh-astra-fastswitch`（原名 `dsh-fastswitch`）。
 
 ## 功能
 
@@ -14,13 +16,13 @@
 ## 安装
 
 ```text
-plugin_manager install_bundle github:camik86/dsh-fastswitch
+plugin_manager install_bundle github:camik86/dsh-astra-fastswitch
 ```
 
 或：
 
 ```bash
-dsh plugin --profile desktop add github:camik86/dsh-fastswitch
+dsh plugin --profile desktop add github:camik86/dsh-astra-fastswitch
 ```
 
 ## 限制与兼容性

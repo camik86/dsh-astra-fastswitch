@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-fastswitch',
+  id: 'dsh-astra-fastswitch',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -99,7 +99,7 @@ window.__ModuleLoader__.load({
           },
         })
         const render = ({ view, t }) => view === 'page' ? h(Setting, { t }) : null
-        ctx.slots.inject('plugins.bundle.config', () => ctx.slots.register({ name: 'plugins.bundle.config', key: '@local/dsh-fastswitch', locale: 'dshFastswitch' }, render))
+        ctx.slots.inject('plugins.bundle.config', () => ctx.slots.register({ name: 'plugins.bundle.config', key: 'dsh-astra-fastswitch', locale: 'dshFastswitch' }, render))
         return () => {
           for (const dispose of disposers) dispose()
           if (typeof unregisterInspector === 'function') unregisterInspector()

@@ -1,6 +1,6 @@
 {
-  "name": "@local/dsh-fastswitch",
-  "version": "0.1.0",
+  "name": "dsh-astra-fastswitch",
+  "version": "0.2.0",
   "type": "module",
   "description": "切换会话时把首屏历史请求的 minMessages 下限从 50 降到 20，减少首屏渲染量。",
   "scripts": {
@@ -40,11 +40,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/camik86/dsh-fastswitch.git"
+    "url": "https://github.com/camik86/dsh-astra-fastswitch.git"
   },
-  "homepage": "https://github.com/camik86/dsh-fastswitch#readme",
+  "homepage": "https://github.com/camik86/dsh-astra-fastswitch#readme",
   "bugs": {
-    "url": "https://github.com/camik86/dsh-fastswitch/issues"
+    "url": "https://github.com/camik86/dsh-astra-fastswitch/issues"
   },
   "keywords": [
     "dsh-plugin",
