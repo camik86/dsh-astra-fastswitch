@@ -1,6 +1,6 @@
 {
   "name": "dsh-astra-fastswitch",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "description": "切换会话时把首屏历史请求的 minMessages 下限从 50 降到 20，减少首屏渲染量。",
   "scripts": {
@@ -14,7 +14,7 @@
     "test/client.test.js"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": ">=0.3.0-rc.1 <0.5.0-0"
   },
   "peerDependencies": {
     "@deepseek-ai/schemastery": "~3.20.1"
