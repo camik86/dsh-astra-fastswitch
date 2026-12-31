@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Faster session switching",
+    "description": "Lowers the first-page history request floor (minMessages from 50 to 20) when opening a session to reduce initial loading; on by default and reversible in plugin settings."
+  }
+}
