@@ -1,6 +1,6 @@
 {
   "name": "dsh-astra-fastswitch",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "type": "module",
   "description": "切换会话时把首屏历史请求的 minMessages 下限从 50 降到 20，减少首屏渲染量。",
   "scripts": {
@@ -10,6 +10,8 @@
     "index.js",
     "client.js",
     "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
     "README.md",
     "test/client.test.js"
   ],
@@ -22,7 +24,8 @@
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
-    "./cordis.patch.yml": "./cordis.patch.yml"
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
   },
   "dsh": {
     "bundle": {
